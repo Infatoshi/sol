@@ -1,0 +1,10 @@
+.venv/
+.ruff_cache/
+__pycache__/
+*.pyc
+
+checkpoints/
+
+artifacts/branch64_smoke/
+artifacts/hf64_fast/
+artifacts/hf64_500step/

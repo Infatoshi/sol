@@ -1,0 +1,37 @@
+{
+  "config": {
+    "wavelength_um": 1.55,
+    "n_background": 1.444,
+    "delta_n_max": 0.001,
+    "pitch_um": 8.0,
+    "input_mode_width_um": 2.0,
+    "width_margin_um": 32.0,
+    "depth_um": 1500.0,
+    "guide_pad_um": 24.0,
+    "min_feature_x_um": 2.0,
+    "min_feature_z_um": 6.0,
+    "px_per_um_x": 1.0,
+    "px_per_um_z": 0.25,
+    "tv_weight": 0.0001,
+    "hf_weight": 0.0001,
+    "basis_weight": 0.05,
+    "cosine_weight": 0.1,
+    "imag_weight": 0.01,
+    "power_weight": 0.01
+  },
+  "domain": {
+    "nx": 544,
+    "nz": 375,
+    "dx": 1.0,
+    "dz": 4.0,
+    "width_um": 544.0,
+    "depth_um": 1500.0
+  },
+  "best_val_cos": 0.900851309299469,
+  "final_metrics": {
+    "val_cos": 0.900851309299469,
+    "val_basis_cos": 0.18685588240623474,
+    "val_mae": 0.023194458335638046,
+    "capture": 0.15319375693798065
+  }
+}

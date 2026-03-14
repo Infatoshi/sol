@@ -1,0 +1,36 @@
+{
+  "layer_name": "transformer.h.0.attn.c_proj",
+  "exact_compile": {
+    "max_abs_err": 1.7881393432617188e-07,
+    "mean_rel_err": 1.6904896626979138e-07,
+    "max_gain": 1.0
+  },
+  "compiled_max_gain": 1.0,
+  "positive_fit": {
+    "best_val_cos": 0.9646516442298889,
+    "val_cos": 0.9646516442298889,
+    "val_basis_cos": 0.36436766386032104,
+    "val_mae": 0.022548478096723557,
+    "capture": 0.19931793212890625
+  },
+  "negative_fit": {
+    "best_val_cos": 0.9630221128463745,
+    "val_cos": 0.9630221128463745,
+    "val_basis_cos": 0.33949795365333557,
+    "val_mae": 0.02145802602171898,
+    "capture": 0.19533151388168335
+  },
+  "heldout_layer_metrics": {
+    "mean_cosine": 0.844865083694458,
+    "p05_cosine": 0.7015990614891052,
+    "mae": 0.017825501039624214,
+    "max_abs_err": 0.15139436721801758,
+    "mean_rel_rmse": 0.6913180947303772,
+    "top1_agreement": 57.45
+  },
+  "model_replacement_metrics": {
+    "loss_delta": -0.015098026820591517,
+    "top1_agreement": 71.42857142857143,
+    "top5_overlap": 88.57142857142858
+  }
+}
